@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-bench"
+version = "0.1.0"
+description = "Benchmark Model Context Protocol tool-calling behavior of LLMs"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["openai>=1.0.0"]
+
+[project.optional-dependencies]
+dataframe = ["pandas>=1.5"]
+
+[project.scripts]
+mcp-bench = "mcp_bench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
